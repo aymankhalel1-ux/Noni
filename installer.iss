@@ -1,8 +1,8 @@
 ; Noni installer script for Inno Setup 6.
-; Build with: ISCC.exe /DMyAppVersion=3.2 installer.iss
+; Build with: ISCC.exe /DMyAppVersion=3.3 installer.iss
 
 #ifndef MyAppVersion
-  #define MyAppVersion "3.2"
+  #define MyAppVersion "3.3"
 #endif
 
 #define MyAppName "Noni"
