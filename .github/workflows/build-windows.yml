@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "Version to build and release (for example 3.2)"
+        description: "Version to build and release (for example 3.3)"
         required: true
-        default: "3.2"
+        default: "3.3"
         type: string
 
 permissions:
@@ -47,7 +47,7 @@ jobs:
           --collect-all speech_recognition
           --hidden-import pyttsx3.drivers.sapi5
           --hidden-import keyring.backends.Windows
-          Noni_AI_Desktop_3.2.py
+          Noni_AI_Desktop_3.3.py
 
       - name: Compile installer with Inno Setup 6
         shell: pwsh
